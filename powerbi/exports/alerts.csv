@@ -1,0 +1,2601 @@
+company_id,alert
+ABB,sales_growth improving
+ABB,profit_growth improving
+ABB,health_score declining
+ADANIENSOL,sales_growth improving
+ADANIENSOL,profit_growth declining
+ADANIENSOL,health_score declining
+ADANIENT,sales_growth improving
+ADANIENT,profit_growth improving
+ADANIENT,health_score declining
+ADANIGREEN,sales_growth declining
+ADANIGREEN,profit_growth improving
+ADANIGREEN,health_score declining
+ADANIPORTS,health_score declining
+ADANIPOWER,sales_growth declining
+ADANIPOWER,profit_growth declining
+ADANIPOWER,health_score declining
+AMBUJACEM,sales_growth declining
+AMBUJACEM,profit_growth improving
+AMBUJACEM,health_score declining
+APOLLOHOSP,sales_growth declining
+APOLLOHOSP,profit_growth improving
+APOLLOHOSP,health_score declining
+ASIANPAINT,sales_growth declining
+ASIANPAINT,profit_growth declining
+ASIANPAINT,health_score declining
+ATGL,sales_growth improving
+ATGL,profit_growth declining
+ATGL,health_score declining
+AXISBANK,sales_growth declining
+AXISBANK,profit_growth declining
+AXISBANK,health_score declining
+BAJAJ-AUTO,sales_growth improving
+BAJAJ-AUTO,profit_growth declining
+BAJAJ-AUTO,health_score declining
+BAJAJFINSV,sales_growth declining
+BAJAJFINSV,profit_growth declining
+BAJAJFINSV,health_score declining
+BAJAJHLDNG,sales_growth declining
+BAJAJHLDNG,profit_growth declining
+BAJAJHLDNG,health_score declining
+BAJFINANCE,sales_growth declining
+BAJFINANCE,profit_growth declining
+BAJFINANCE,health_score declining
+BANKBARODA,sales_growth declining
+BANKBARODA,profit_growth declining
+BANKBARODA,health_score declining
+BEL,sales_growth declining
+BEL,profit_growth declining
+BEL,health_score declining
+BHARTIARTL,sales_growth declining
+BHARTIARTL,profit_growth improving
+BHARTIARTL,health_score declining
+BHEL,sales_growth improving
+BHEL,profit_growth improving
+BHEL,health_score declining
+BOSCHLTD,sales_growth declining
+BOSCHLTD,profit_growth declining
+BOSCHLTD,health_score declining
+BPCL,sales_growth improving
+BPCL,profit_growth declining
+BPCL,health_score declining
+BRITANNIA,sales_growth declining
+BRITANNIA,profit_growth improving
+BRITANNIA,health_score declining
+CANBK,sales_growth declining
+CANBK,profit_growth declining
+CANBK,health_score declining
+CHOLAFIN,sales_growth declining
+CHOLAFIN,profit_growth declining
+CHOLAFIN,health_score declining
+CIPLA,sales_growth declining
+CIPLA,profit_growth declining
+CIPLA,health_score declining
+COALINDIA,sales_growth declining
+COALINDIA,profit_growth declining
+COALINDIA,health_score declining
+DABUR,sales_growth declining
+DABUR,profit_growth declining
+DABUR,health_score declining
+DIVISLAB,sales_growth improving
+DIVISLAB,profit_growth improving
+DIVISLAB,health_score declining
+DLF,sales_growth declining
+DLF,profit_growth improving
+DLF,health_score declining
+DMART,sales_growth declining
+DMART,profit_growth improving
+DMART,health_score declining
+DRREDDY,sales_growth declining
+DRREDDY,profit_growth declining
+DRREDDY,health_score declining
+EICHERMOT,sales_growth declining
+EICHERMOT,profit_growth declining
+EICHERMOT,health_score declining
+GAIL,sales_growth improving
+GAIL,profit_growth declining
+GAIL,health_score declining
+GODREJCP,sales_growth declining
+GODREJCP,profit_growth improving
+GODREJCP,health_score declining
+GRASIM,sales_growth declining
+GRASIM,profit_growth declining
+GRASIM,health_score declining
+HAL,sales_growth declining
+HAL,profit_growth declining
+HAL,health_score declining
+HAVELLS,sales_growth improving
+HAVELLS,profit_growth declining
+HAVELLS,health_score declining
+HCLTECH,sales_growth improving
+HCLTECH,profit_growth improving
+HCLTECH,health_score improving
+HDFCBANK,sales_growth declining
+HDFCBANK,profit_growth declining
+HDFCBANK,health_score declining
+HDFCLIFE,sales_growth declining
+HDFCLIFE,profit_growth declining
+HDFCLIFE,health_score declining
+HEROMOTOCO,sales_growth declining
+HEROMOTOCO,profit_growth declining
+HEROMOTOCO,health_score declining
+HINDALCO,sales_growth improving
+HINDALCO,profit_growth improving
+HINDALCO,health_score declining
+HINDUNILVR,sales_growth declining
+HINDUNILVR,profit_growth improving
+HINDUNILVR,health_score declining
+ICICIBANK,sales_growth declining
+ICICIBANK,profit_growth declining
+ICICIBANK,health_score declining
+ICICIGI,sales_growth declining
+ICICIGI,profit_growth improving
+ICICIGI,health_score declining
+ICICIPRULI,sales_growth declining
+ICICIPRULI,profit_growth improving
+ICICIPRULI,health_score declining
+INDIGO,sales_growth declining
+INDIGO,profit_growth improving
+INDIGO,health_score declining
+INDUSINDBK,sales_growth declining
+INDUSINDBK,profit_growth declining
+INDUSINDBK,health_score declining
+INFY,sales_growth declining
+INFY,profit_growth declining
+INFY,health_score declining
+IOC,sales_growth improving
+IOC,profit_growth declining
+IOC,health_score declining
+IRCTC,sales_growth declining
+IRCTC,profit_growth declining
+IRCTC,health_score declining
+IRFC,sales_growth declining
+IRFC,profit_growth declining
+IRFC,health_score declining
+ITC,sales_growth improving
+ITC,profit_growth declining
+ITC,health_score declining
+JINDALSTEL,sales_growth improving
+JINDALSTEL,profit_growth declining
+JINDALSTEL,health_score declining
+JIOFIN,sales_growth declining
+JIOFIN,profit_growth declining
+JIOFIN,health_score declining
+JSWENERGY,sales_growth declining
+JSWENERGY,profit_growth declining
+JSWENERGY,health_score declining
+JSWSTEEL,sales_growth declining
+JSWSTEEL,profit_growth declining
+JSWSTEEL,health_score declining
+KOTAKBANK,sales_growth declining
+KOTAKBANK,profit_growth improving
+KOTAKBANK,health_score declining
+LICI,sales_growth declining
+LICI,profit_growth declining
+LICI,health_score declining
+LODHA,sales_growth improving
+LODHA,profit_growth declining
+LODHA,health_score declining
+LT,sales_growth declining
+LT,profit_growth declining
+LT,health_score declining
+LTIM,sales_growth declining
+LTIM,profit_growth declining
+LTIM,health_score declining
+M&M,sales_growth declining
+M&M,profit_growth declining
+M&M,health_score declining
+MARUTI,sales_growth declining
+MARUTI,profit_growth declining
+MARUTI,health_score declining
+MOTHERSON,sales_growth declining
+MOTHERSON,profit_growth declining
+MOTHERSON,health_score declining
+NAUKRI,sales_growth declining
+NAUKRI,profit_growth improving
+NAUKRI,health_score declining
+NESTLEIND,sales_growth declining
+NESTLEIND,profit_growth declining
+NESTLEIND,health_score declining
+NHPC,sales_growth improving
+NHPC,profit_growth declining
+NHPC,health_score declining
+NTPC,sales_growth improving
+NTPC,profit_growth declining
+NTPC,health_score declining
+ONGC,sales_growth improving
+ONGC,profit_growth declining
+ONGC,health_score declining
+PFC,sales_growth declining
+PFC,profit_growth declining
+PFC,health_score declining
+PIDILITIND,sales_growth declining
+PIDILITIND,profit_growth declining
+PIDILITIND,health_score declining
+PNB,sales_growth improving
+PNB,profit_growth improving
+PNB,health_score declining
+POWERGRID,sales_growth declining
+POWERGRID,profit_growth improving
+POWERGRID,health_score declining
+RECLTD,sales_growth declining
+RECLTD,profit_growth declining
+RECLTD,health_score declining
+RELIANCE,sales_growth improving
+RELIANCE,profit_growth declining
+RELIANCE,health_score declining
+SBILIFE,sales_growth declining
+SBILIFE,profit_growth improving
+SBILIFE,health_score declining
+SBIN,sales_growth declining
+SBIN,profit_growth declining
+SBIN,health_score declining
+SHREECEM,sales_growth improving
+SHREECEM,profit_growth declining
+SHREECEM,health_score declining
+SHRIRAMFIN,sales_growth declining
+SHRIRAMFIN,profit_growth improving
+SHRIRAMFIN,health_score declining
+SIEMENS,roe improving
+SIEMENS,sales_growth declining
+SIEMENS,profit_growth improving
+SIEMENS,health_score declining
+SUNPHARMA,sales_growth declining
+SUNPHARMA,profit_growth improving
+SUNPHARMA,health_score declining
+TATACONSUM,sales_growth declining
+TATACONSUM,profit_growth improving
+TATACONSUM,health_score declining
+TATAMOTORS,sales_growth declining
+TATAMOTORS,profit_growth declining
+TATAMOTORS,health_score declining
+TATAPOWER,sales_growth declining
+TATAPOWER,profit_growth declining
+TATAPOWER,health_score declining
+TATASTEEL,sales_growth improving
+TATASTEEL,profit_growth improving
+TATASTEEL,health_score declining
+TCS,sales_growth declining
+TCS,profit_growth declining
+TCS,health_score declining
+TECHM,sales_growth improving
+TECHM,profit_growth improving
+TECHM,health_score declining
+TITAN,sales_growth declining
+TITAN,profit_growth declining
+TITAN,health_score declining
+TORNTPHARM,sales_growth declining
+TORNTPHARM,profit_growth declining
+TORNTPHARM,health_score declining
+TRENT,sales_growth declining
+TRENT,profit_growth declining
+TRENT,health_score declining
+TVSMOTOR,sales_growth declining
+TVSMOTOR,profit_growth declining
+TVSMOTOR,health_score declining
+ULTRACEMCO,sales_growth declining
+ULTRACEMCO,profit_growth declining
+ULTRACEMCO,health_score declining
+UNIONBANK,sales_growth declining
+UNIONBANK,profit_growth declining
+UNIONBANK,health_score declining
+UNITDSPR,sales_growth declining
+UNITDSPR,profit_growth declining
+UNITDSPR,health_score declining
+VBL,sales_growth declining
+VBL,profit_growth declining
+VBL,health_score declining
+VEDL,sales_growth improving
+VEDL,profit_growth improving
+VEDL,health_score declining
+WIPRO,sales_growth declining
+WIPRO,profit_growth improving
+WIPRO,health_score declining
+ZOMATO,sales_growth declining
+ZOMATO,profit_growth improving
+ZOMATO,health_score declining
+ZYDUSLIFE,sales_growth declining
+ZYDUSLIFE,profit_growth declining
+ZYDUSLIFE,health_score declining
+ADANIENSOL,Sales growth accelerating
+APOLLOHOSP,Profit growth accelerating
+DIVISLAB,Sales growth accelerating
+DIVISLAB,Profit growth accelerating
+HINDALCO,Profit growth accelerating
+LODHA,Sales growth accelerating
+TECHM,Sales growth accelerating
+TECHM,Profit growth accelerating
+WIPRO,Profit growth accelerating
+ABB,Weak Cash Conversion
+ABB,Weak Cash Conversion
+ABB,Weak Cash Conversion
+ABB,Weak Cash Conversion
+ABB,Weak Cash Conversion
+ABB,Weak Cash Conversion
+ABB,Weak Cash Conversion
+ABB,Weak Cash Conversion
+ABB,Weak Cash Conversion
+ABB,Weak Cash Conversion
+ABB,Weak Cash Conversion
+ABB,Weak Cash Conversion
+ABB,Poor Health Score
+ADANIENSOL,Poor Health Score
+ADANIENSOL,High Debt
+ADANIENSOL,Low Interest Coverage
+ADANIENSOL,Negative Profit Growth
+ADANIENSOL,High Debt
+ADANIENSOL,Negative Profit Growth
+ADANIENSOL,High Debt
+ADANIENSOL,High Debt
+ADANIENSOL,Low Interest Coverage
+ADANIENSOL,Negative Profit Growth
+ADANIENSOL,High Debt
+ADANIENSOL,Low Interest Coverage
+ADANIENSOL,High Debt
+ADANIENSOL,Low Interest Coverage
+ADANIENSOL,Negative Sales Growth
+ADANIENSOL,High Debt
+ADANIENSOL,Low Interest Coverage
+ADANIENSOL,Negative Profit Growth
+ADANIENSOL,High Debt
+ADANIENSOL,Low Interest Coverage
+ADANIENSOL,High Debt
+ADANIENSOL,Negative Profit Growth
+ADANIENSOL,Negative Profit Growth
+ADANIENSOL,Poor Health Score
+ADANIENT,High Debt
+ADANIENT,Low Interest Coverage
+ADANIENT,Poor Health Score
+ADANIENT,High Debt
+ADANIENT,Low Interest Coverage
+ADANIENT,High Debt
+ADANIENT,Low Interest Coverage
+ADANIENT,Negative Profit Growth
+ADANIENT,Low Interest Coverage
+ADANIENT,Negative Profit Growth
+ADANIENT,Negative Sales Growth
+ADANIENT,Low Interest Coverage
+ADANIENT,Negative Profit Growth
+ADANIENT,Low Interest Coverage
+ADANIENT,Negative Profit Growth
+ADANIENT,Negative Sales Growth
+ADANIENT,Low Interest Coverage
+ADANIENT,Negative Profit Growth
+ADANIENT,Low Interest Coverage
+ADANIENT,Low Interest Coverage
+ADANIENT,Negative Sales Growth
+ADANIENT,Low Interest Coverage
+ADANIENT,Negative Profit Growth
+ADANIENT,Negative Sales Growth
+ADANIENT,Poor Health Score
+ADANIGREEN,High Debt
+ADANIGREEN,Low Interest Coverage
+ADANIGREEN,Weak Cash Conversion
+ADANIGREEN,Poor Health Score
+ADANIGREEN,High Debt
+ADANIGREEN,Low Interest Coverage
+ADANIGREEN,Weak Cash Conversion
+ADANIGREEN,High Debt
+ADANIGREEN,Low Interest Coverage
+ADANIGREEN,Weak Cash Conversion
+ADANIGREEN,High Debt
+ADANIGREEN,Low Interest Coverage
+ADANIGREEN,Negative Profit Growth
+ADANIGREEN,Weak Cash Conversion
+ADANIGREEN,High Debt
+ADANIGREEN,Low Interest Coverage
+ADANIGREEN,Negative Profit Growth
+ADANIGREEN,High Debt
+ADANIGREEN,Low Interest Coverage
+ADANIGREEN,High Debt
+ADANIGREEN,Low Interest Coverage
+ADANIGREEN,High Debt
+ADANIGREEN,Low Interest Coverage
+ADANIGREEN,Low Interest Coverage
+ADANIPORTS,Negative Profit Growth
+ADANIPORTS,Negative Profit Growth
+ADANIPORTS,Negative Profit Growth
+ADANIPORTS,Negative Profit Growth
+ADANIPORTS,Negative Sales Growth
+ADANIPORTS,Negative Sales Growth
+ADANIPORTS,Negative Sales Growth
+ADANIPORTS,Negative Sales Growth
+ADANIPORTS,Negative Profit Growth
+ADANIPORTS,Negative Profit Growth
+ADANIPORTS,Negative Profit Growth
+ADANIPORTS,Negative Profit Growth
+ADANIPORTS,Negative Profit Growth
+ADANIPORTS,Negative Profit Growth
+ADANIPORTS,Negative Profit Growth
+ADANIPORTS,Negative Profit Growth
+ADANIPORTS,Poor Health Score
+ADANIPORTS,Poor Health Score
+ADANIPORTS,Poor Health Score
+ADANIPORTS,Poor Health Score
+ADANIPOWER,High Debt
+ADANIPOWER,Low Interest Coverage
+ADANIPOWER,Weak Cash Conversion
+ADANIPOWER,Poor Health Score
+ADANIPOWER,High Debt
+ADANIPOWER,Low Interest Coverage
+ADANIPOWER,Negative Profit Growth
+ADANIPOWER,Weak Cash Conversion
+ADANIPOWER,High Debt
+ADANIPOWER,Low Interest Coverage
+ADANIPOWER,Weak Cash Conversion
+ADANIPOWER,High Debt
+ADANIPOWER,Low Interest Coverage
+ADANIPOWER,Negative Profit Growth
+ADANIPOWER,High Debt
+ADANIPOWER,Low Interest Coverage
+ADANIPOWER,Negative Profit Growth
+ADANIPOWER,Negative Sales Growth
+ADANIPOWER,Weak Cash Conversion
+ADANIPOWER,Poor Health Score
+ADANIPOWER,High Debt
+ADANIPOWER,Low Interest Coverage
+ADANIPOWER,Negative Profit Growth
+ADANIPOWER,Negative Sales Growth
+ADANIPOWER,Weak Cash Conversion
+ADANIPOWER,Poor Health Score
+ADANIPOWER,High Debt
+ADANIPOWER,Low Interest Coverage
+ADANIPOWER,Negative Profit Growth
+ADANIPOWER,Weak Cash Conversion
+ADANIPOWER,Poor Health Score
+ADANIPOWER,High Debt
+ADANIPOWER,Low Interest Coverage
+ADANIPOWER,Weak Cash Conversion
+ADANIPOWER,High Debt
+ADANIPOWER,Low Interest Coverage
+ADANIPOWER,Negative Profit Growth
+ADANIPOWER,Negative Sales Growth
+ADANIPOWER,High Debt
+ADANIPOWER,Negative Profit Growth
+ADANIPOWER,Poor Health Score
+AMBUJACEM,Negative Profit Growth
+AMBUJACEM,Negative Sales Growth
+AMBUJACEM,Negative Profit Growth
+AMBUJACEM,Negative Sales Growth
+AMBUJACEM,Negative Profit Growth
+AMBUJACEM,Negative Sales Growth
+AMBUJACEM,Negative Profit Growth
+AMBUJACEM,Poor Health Score
+AMBUJACEM,Negative Sales Growth
+AMBUJACEM,Negative Profit Growth
+AMBUJACEM,Negative Sales Growth
+AMBUJACEM,Poor Health Score
+APOLLOHOSP,Negative Profit Growth
+APOLLOHOSP,Negative Profit Growth
+APOLLOHOSP,Negative Profit Growth
+APOLLOHOSP,Negative Profit Growth
+APOLLOHOSP,Negative Sales Growth
+APOLLOHOSP,Negative Profit Growth
+APOLLOHOSP,Poor Health Score
+ASIANPAINT,Negative Profit Growth
+ASIANPAINT,Weak Cash Conversion
+ASIANPAINT,Negative Profit Growth
+ASIANPAINT,Weak Cash Conversion
+ASIANPAINT,Weak Cash Conversion
+ASIANPAINT,Weak Cash Conversion
+ASIANPAINT,Negative Profit Growth
+ASIANPAINT,Negative Sales Growth
+ASIANPAINT,Poor Health Score
+ATGL,Poor Health Score
+ATGL,Negative Sales Growth
+ATGL,Poor Health Score
+AXISBANK,High Debt
+AXISBANK,Low Interest Coverage
+AXISBANK,Weak Cash Conversion
+AXISBANK,Poor Health Score
+AXISBANK,High Debt
+AXISBANK,Low Interest Coverage
+AXISBANK,High Debt
+AXISBANK,Low Interest Coverage
+AXISBANK,Weak Cash Conversion
+AXISBANK,High Debt
+AXISBANK,Low Interest Coverage
+AXISBANK,Weak Cash Conversion
+AXISBANK,High Debt
+AXISBANK,Negative Profit Growth
+AXISBANK,High Debt
+AXISBANK,Negative Profit Growth
+AXISBANK,Weak Cash Conversion
+AXISBANK,Poor Health Score
+AXISBANK,High Debt
+AXISBANK,High Debt
+AXISBANK,Negative Profit Growth
+AXISBANK,High Debt
+AXISBANK,High Debt
+AXISBANK,Low Interest Coverage
+AXISBANK,High Debt
+AXISBANK,Low Interest Coverage
+AXISBANK,Negative Profit Growth
+AXISBANK,High Debt
+AXISBANK,Low Interest Coverage
+AXISBANK,Weak Cash Conversion
+AXISBANK,Low Interest Coverage
+AXISBANK,Poor Health Score
+BAJAJ-AUTO,Negative Profit Growth
+BAJAJ-AUTO,Negative Profit Growth
+BAJAJ-AUTO,Negative Profit Growth
+BAJAJ-AUTO,Negative Profit Growth
+BAJAJ-AUTO,Negative Sales Growth
+BAJAJ-AUTO,Negative Sales Growth
+BAJAJ-AUTO,Negative Sales Growth
+BAJAJ-AUTO,Negative Sales Growth
+BAJAJ-AUTO,Negative Sales Growth
+BAJAJ-AUTO,Negative Sales Growth
+BAJAJ-AUTO,Negative Sales Growth
+BAJAJ-AUTO,Negative Sales Growth
+BAJAJ-AUTO,Negative Profit Growth
+BAJAJ-AUTO,Negative Sales Growth
+BAJAJ-AUTO,Negative Profit Growth
+BAJAJ-AUTO,Negative Sales Growth
+BAJAJ-AUTO,Negative Profit Growth
+BAJAJ-AUTO,Negative Sales Growth
+BAJAJ-AUTO,Negative Profit Growth
+BAJAJ-AUTO,Negative Sales Growth
+BAJAJ-AUTO,Negative Profit Growth
+BAJAJ-AUTO,Negative Profit Growth
+BAJAJ-AUTO,Negative Profit Growth
+BAJAJ-AUTO,Negative Profit Growth
+BAJAJ-AUTO,Negative Profit Growth
+BAJAJ-AUTO,Poor Health Score
+BAJAJFINSV,Weak Cash Conversion
+BAJAJFINSV,Poor Health Score
+BAJAJFINSV,High Debt
+BAJAJFINSV,Negative Profit Growth
+BAJAJFINSV,Negative Sales Growth
+BAJAJFINSV,Weak Cash Conversion
+BAJAJFINSV,High Debt
+BAJAJFINSV,Weak Cash Conversion
+BAJAJFINSV,High Debt
+BAJAJFINSV,Weak Cash Conversion
+BAJAJFINSV,High Debt
+BAJAJFINSV,Weak Cash Conversion
+BAJAJFINSV,High Debt
+BAJAJFINSV,Weak Cash Conversion
+BAJAJFINSV,High Debt
+BAJAJFINSV,Weak Cash Conversion
+BAJAJFINSV,High Debt
+BAJAJFINSV,Low Interest Coverage
+BAJAJFINSV,Weak Cash Conversion
+BAJAJFINSV,High Debt
+BAJAJFINSV,High Debt
+BAJAJFINSV,Weak Cash Conversion
+BAJAJFINSV,High Debt
+BAJAJFINSV,Weak Cash Conversion
+BAJAJFINSV,High Debt
+BAJAJFINSV,Weak Cash Conversion
+BAJAJFINSV,Poor Health Score
+BAJAJHLDNG,Weak Cash Conversion
+BAJAJHLDNG,Weak Cash Conversion
+BAJAJHLDNG,Weak Cash Conversion
+BAJAJHLDNG,Negative Sales Growth
+BAJAJHLDNG,Weak Cash Conversion
+BAJAJHLDNG,Negative Sales Growth
+BAJAJHLDNG,Weak Cash Conversion
+BAJAJHLDNG,Weak Cash Conversion
+BAJAJHLDNG,Weak Cash Conversion
+BAJAJHLDNG,Weak Cash Conversion
+BAJAJHLDNG,Weak Cash Conversion
+BAJAJHLDNG,Poor Health Score
+BAJFINANCE,High Debt
+BAJFINANCE,Weak Cash Conversion
+BAJFINANCE,Poor Health Score
+BAJFINANCE,High Debt
+BAJFINANCE,Weak Cash Conversion
+BAJFINANCE,High Debt
+BAJFINANCE,Weak Cash Conversion
+BAJFINANCE,High Debt
+BAJFINANCE,Weak Cash Conversion
+BAJFINANCE,High Debt
+BAJFINANCE,Weak Cash Conversion
+BAJFINANCE,High Debt
+BAJFINANCE,Weak Cash Conversion
+BAJFINANCE,High Debt
+BAJFINANCE,Negative Profit Growth
+BAJFINANCE,Weak Cash Conversion
+BAJFINANCE,Poor Health Score
+BAJFINANCE,High Debt
+BAJFINANCE,Low Interest Coverage
+BAJFINANCE,Weak Cash Conversion
+BAJFINANCE,High Debt
+BAJFINANCE,Low Interest Coverage
+BAJFINANCE,Weak Cash Conversion
+BAJFINANCE,High Debt
+BAJFINANCE,Weak Cash Conversion
+BAJFINANCE,Poor Health Score
+BANKBARODA,High Debt
+BANKBARODA,High Debt
+BANKBARODA,High Debt
+BANKBARODA,Negative Profit Growth
+BANKBARODA,High Debt
+BANKBARODA,Negative Profit Growth
+BANKBARODA,High Debt
+BANKBARODA,Negative Profit Growth
+BANKBARODA,Negative Sales Growth
+BANKBARODA,High Debt
+BANKBARODA,Negative Profit Growth
+BANKBARODA,High Debt
+BANKBARODA,Negative Profit Growth
+BANKBARODA,Weak Cash Conversion
+BANKBARODA,Poor Health Score
+BANKBARODA,High Debt
+BANKBARODA,Negative Profit Growth
+BANKBARODA,High Debt
+BANKBARODA,Negative Sales Growth
+BANKBARODA,Weak Cash Conversion
+BANKBARODA,High Debt
+BANKBARODA,Negative Sales Growth
+BANKBARODA,High Debt
+BANKBARODA,Weak Cash Conversion
+BANKBARODA,High Debt
+BANKBARODA,Low Interest Coverage
+BANKBARODA,Weak Cash Conversion
+BANKBARODA,Low Interest Coverage
+BANKBARODA,Poor Health Score
+BEL,High Debt
+BEL,Weak Cash Conversion
+BEL,Poor Health Score
+BEL,High Debt
+BEL,Weak Cash Conversion
+BEL,High Debt
+BEL,High Debt
+BEL,Weak Cash Conversion
+BEL,Negative Profit Growth
+BEL,Weak Cash Conversion
+BEL,Negative Profit Growth
+BEL,Weak Cash Conversion
+BEL,Poor Health Score
+BHARTIARTL,Poor Health Score
+BHARTIARTL,High Debt
+BHARTIARTL,Negative Profit Growth
+BHARTIARTL,Negative Sales Growth
+BHARTIARTL,Negative Profit Growth
+BHARTIARTL,Negative Sales Growth
+BHARTIARTL,Negative Profit Growth
+BHARTIARTL,Negative Sales Growth
+BHARTIARTL,Negative Profit Growth
+BHARTIARTL,Weak Cash Conversion
+BHARTIARTL,Poor Health Score
+BHARTIARTL,High Debt
+BHARTIARTL,Negative Profit Growth
+BHARTIARTL,Weak Cash Conversion
+BHARTIARTL,Poor Health Score
+BHARTIARTL,High Debt
+BHARTIARTL,Negative Profit Growth
+BHARTIARTL,High Debt
+BHARTIARTL,High Debt
+BHARTIARTL,Negative Profit Growth
+BHARTIARTL,Poor Health Score
+BHEL,Weak Cash Conversion
+BHEL,Negative Profit Growth
+BHEL,Negative Sales Growth
+BHEL,Negative Profit Growth
+BHEL,Negative Sales Growth
+BHEL,Low Interest Coverage
+BHEL,Negative Profit Growth
+BHEL,Negative Sales Growth
+BHEL,Weak Cash Conversion
+BHEL,Negative Profit Growth
+BHEL,Negative Profit Growth
+BHEL,Weak Cash Conversion
+BHEL,Low Interest Coverage
+BHEL,Negative Profit Growth
+BHEL,Negative Sales Growth
+BHEL,Low Interest Coverage
+BHEL,Negative Sales Growth
+BHEL,Weak Cash Conversion
+BHEL,Low Interest Coverage
+BHEL,Negative Profit Growth
+BHEL,Low Interest Coverage
+BHEL,Weak Cash Conversion
+BHEL,Low Interest Coverage
+BHEL,Negative Profit Growth
+BHEL,Weak Cash Conversion
+BHEL,Poor Health Score
+BHEL,Low Interest Coverage
+BHEL,Poor Health Score
+BOSCHLTD,Negative Profit Growth
+BOSCHLTD,Negative Sales Growth
+BOSCHLTD,Negative Profit Growth
+BOSCHLTD,Weak Cash Conversion
+BOSCHLTD,Negative Profit Growth
+BOSCHLTD,Negative Sales Growth
+BOSCHLTD,Negative Profit Growth
+BOSCHLTD,Negative Sales Growth
+BOSCHLTD,Weak Cash Conversion
+BOSCHLTD,Negative Profit Growth
+BOSCHLTD,Poor Health Score
+BPCL,Negative Sales Growth
+BPCL,Negative Sales Growth
+BPCL,Negative Profit Growth
+BPCL,Negative Profit Growth
+BPCL,Negative Sales Growth
+BPCL,Negative Sales Growth
+BPCL,Negative Profit Growth
+BPCL,Negative Profit Growth
+BPCL,Negative Sales Growth
+BPCL,Negative Profit Growth
+BPCL,Negative Sales Growth
+BPCL,Poor Health Score
+BRITANNIA,Weak Cash Conversion
+BRITANNIA,Negative Profit Growth
+BRITANNIA,Negative Profit Growth
+BRITANNIA,Negative Profit Growth
+BRITANNIA,Poor Health Score
+CANBK,High Debt
+CANBK,High Debt
+CANBK,Negative Profit Growth
+CANBK,High Debt
+CANBK,High Debt
+CANBK,Negative Profit Growth
+CANBK,Weak Cash Conversion
+CANBK,Poor Health Score
+CANBK,High Debt
+CANBK,Low Interest Coverage
+CANBK,Negative Profit Growth
+CANBK,Negative Sales Growth
+CANBK,High Debt
+CANBK,Negative Profit Growth
+CANBK,Negative Sales Growth
+CANBK,High Debt
+CANBK,Negative Profit Growth
+CANBK,High Debt
+CANBK,Negative Profit Growth
+CANBK,High Debt
+CANBK,Low Interest Coverage
+CANBK,Negative Profit Growth
+CANBK,High Debt
+CANBK,Low Interest Coverage
+CANBK,Weak Cash Conversion
+CANBK,High Debt
+CANBK,Low Interest Coverage
+CANBK,Weak Cash Conversion
+CANBK,High Debt
+CANBK,Low Interest Coverage
+CANBK,Low Interest Coverage
+CANBK,Poor Health Score
+CHOLAFIN,High Debt
+CHOLAFIN,Weak Cash Conversion
+CHOLAFIN,Poor Health Score
+CHOLAFIN,High Debt
+CHOLAFIN,Weak Cash Conversion
+CHOLAFIN,High Debt
+CHOLAFIN,Weak Cash Conversion
+CHOLAFIN,High Debt
+CHOLAFIN,Weak Cash Conversion
+CHOLAFIN,High Debt
+CHOLAFIN,Weak Cash Conversion
+CHOLAFIN,High Debt
+CHOLAFIN,Weak Cash Conversion
+CHOLAFIN,High Debt
+CHOLAFIN,Weak Cash Conversion
+CHOLAFIN,High Debt
+CHOLAFIN,Negative Profit Growth
+CHOLAFIN,Weak Cash Conversion
+CHOLAFIN,High Debt
+CHOLAFIN,Weak Cash Conversion
+CHOLAFIN,High Debt
+CHOLAFIN,Weak Cash Conversion
+CHOLAFIN,High Debt
+CHOLAFIN,Weak Cash Conversion
+CHOLAFIN,High Debt
+CHOLAFIN,Weak Cash Conversion
+CHOLAFIN,Poor Health Score
+CIPLA,Negative Profit Growth
+CIPLA,Negative Profit Growth
+CIPLA,Negative Profit Growth
+CIPLA,Poor Health Score
+COALINDIA,Negative Profit Growth
+COALINDIA,Negative Profit Growth
+COALINDIA,Negative Profit Growth
+COALINDIA,Negative Profit Growth
+COALINDIA,Negative Profit Growth
+COALINDIA,Negative Sales Growth
+COALINDIA,Weak Cash Conversion
+COALINDIA,Negative Profit Growth
+COALINDIA,Negative Sales Growth
+COALINDIA,Weak Cash Conversion
+COALINDIA,Negative Profit Growth
+COALINDIA,Negative Sales Growth
+COALINDIA,Poor Health Score
+DABUR,Negative Sales Growth
+DABUR,Negative Sales Growth
+DABUR,Negative Profit Growth
+DABUR,Negative Profit Growth
+DABUR,Poor Health Score
+DIVISLAB,Negative Profit Growth
+DIVISLAB,Negative Profit Growth
+DIVISLAB,Negative Sales Growth
+DIVISLAB,Negative Profit Growth
+DIVISLAB,Negative Sales Growth
+DIVISLAB,Negative Profit Growth
+DIVISLAB,Poor Health Score
+DLF,Low Interest Coverage
+DLF,Poor Health Score
+DLF,Low Interest Coverage
+DLF,Negative Profit Growth
+DLF,Low Interest Coverage
+DLF,Negative Profit Growth
+DLF,Negative Sales Growth
+DLF,Low Interest Coverage
+DLF,Negative Profit Growth
+DLF,Low Interest Coverage
+DLF,Negative Sales Growth
+DLF,Weak Cash Conversion
+DLF,Low Interest Coverage
+DLF,Negative Sales Growth
+DLF,Weak Cash Conversion
+DLF,Low Interest Coverage
+DLF,Negative Profit Growth
+DLF,Low Interest Coverage
+DLF,Negative Profit Growth
+DLF,Negative Sales Growth
+DLF,Weak Cash Conversion
+DLF,Low Interest Coverage
+DLF,Negative Profit Growth
+DLF,Negative Sales Growth
+DLF,Negative Sales Growth
+DLF,Poor Health Score
+DMART,Negative Profit Growth
+DMART,Negative Sales Growth
+DMART,Poor Health Score
+DRREDDY,Negative Profit Growth
+DRREDDY,Negative Profit Growth
+DRREDDY,Negative Sales Growth
+DRREDDY,Negative Profit Growth
+DRREDDY,Negative Profit Growth
+DRREDDY,Negative Profit Growth
+DRREDDY,Poor Health Score
+EICHERMOT,Negative Sales Growth
+EICHERMOT,Negative Profit Growth
+EICHERMOT,Negative Sales Growth
+EICHERMOT,Negative Profit Growth
+EICHERMOT,Negative Sales Growth
+EICHERMOT,Poor Health Score
+GAIL,Negative Profit Growth
+GAIL,Negative Sales Growth
+GAIL,Negative Profit Growth
+GAIL,Negative Sales Growth
+GAIL,Negative Sales Growth
+GAIL,Negative Sales Growth
+GAIL,Negative Profit Growth
+GAIL,Negative Sales Growth
+GAIL,Negative Profit Growth
+GAIL,Negative Sales Growth
+GAIL,Poor Health Score
+GODREJCP,Negative Profit Growth
+GODREJCP,Negative Profit Growth
+GODREJCP,Negative Profit Growth
+GODREJCP,Negative Sales Growth
+GODREJCP,Negative Profit Growth
+GODREJCP,Negative Profit Growth
+GODREJCP,Weak Cash Conversion
+GODREJCP,Negative Profit Growth
+GODREJCP,Poor Health Score
+GRASIM,Negative Profit Growth
+GRASIM,Negative Profit Growth
+GRASIM,Negative Profit Growth
+GRASIM,Weak Cash Conversion
+GRASIM,Negative Profit Growth
+GRASIM,Weak Cash Conversion
+GRASIM,Low Interest Coverage
+GRASIM,Negative Sales Growth
+GRASIM,Negative Profit Growth
+GRASIM,Weak Cash Conversion
+GRASIM,Negative Profit Growth
+GRASIM,Weak Cash Conversion
+GRASIM,Negative Profit Growth
+GRASIM,Poor Health Score
+HAL,Poor Health Score
+HAL,Negative Profit Growth
+HAL,Poor Health Score
+HAL,Negative Profit Growth
+HAL,Poor Health Score
+HAL,Negative Profit Growth
+HAL,Weak Cash Conversion
+HAL,Negative Profit Growth
+HAL,Weak Cash Conversion
+HAL,Weak Cash Conversion
+HAL,Poor Health Score
+HAVELLS,Negative Profit Growth
+HAVELLS,Negative Profit Growth
+HAVELLS,Negative Sales Growth
+HAVELLS,Weak Cash Conversion
+HAVELLS,Negative Profit Growth
+HAVELLS,Negative Sales Growth
+HAVELLS,Negative Profit Growth
+HAVELLS,Negative Sales Growth
+HAVELLS,Negative Profit Growth
+HAVELLS,Poor Health Score
+HCLTECH,Negative Profit Growth
+HCLTECH,Negative Sales Growth
+HCLTECH,Poor Health Score
+HCLTECH,Poor Health Score
+HDFCBANK,High Debt
+HDFCBANK,Low Interest Coverage
+HDFCBANK,Weak Cash Conversion
+HDFCBANK,Poor Health Score
+HDFCBANK,High Debt
+HDFCBANK,Low Interest Coverage
+HDFCBANK,Weak Cash Conversion
+HDFCBANK,High Debt
+HDFCBANK,Low Interest Coverage
+HDFCBANK,Weak Cash Conversion
+HDFCBANK,High Debt
+HDFCBANK,Low Interest Coverage
+HDFCBANK,Weak Cash Conversion
+HDFCBANK,High Debt
+HDFCBANK,Low Interest Coverage
+HDFCBANK,High Debt
+HDFCBANK,Low Interest Coverage
+HDFCBANK,High Debt
+HDFCBANK,Low Interest Coverage
+HDFCBANK,Weak Cash Conversion
+HDFCBANK,High Debt
+HDFCBANK,Low Interest Coverage
+HDFCBANK,Weak Cash Conversion
+HDFCBANK,High Debt
+HDFCBANK,Low Interest Coverage
+HDFCBANK,High Debt
+HDFCBANK,Low Interest Coverage
+HDFCBANK,Weak Cash Conversion
+HDFCBANK,High Debt
+HDFCBANK,Low Interest Coverage
+HDFCBANK,Weak Cash Conversion
+HDFCBANK,High Debt
+HDFCBANK,Low Interest Coverage
+HDFCBANK,Weak Cash Conversion
+HDFCBANK,Low Interest Coverage
+HDFCBANK,Poor Health Score
+HDFCLIFE,Negative Sales Growth
+HDFCLIFE,Negative Sales Growth
+HDFCLIFE,Negative Profit Growth
+HDFCLIFE,Negative Sales Growth
+HDFCLIFE,Negative Sales Growth
+HDFCLIFE,Poor Health Score
+HEROMOTOCO,Negative Profit Growth
+HEROMOTOCO,Weak Cash Conversion
+HEROMOTOCO,Negative Sales Growth
+HEROMOTOCO,Negative Profit Growth
+HEROMOTOCO,Negative Profit Growth
+HEROMOTOCO,Negative Sales Growth
+HEROMOTOCO,Poor Health Score
+HINDALCO,Poor Health Score
+HINDALCO,Negative Profit Growth
+HINDALCO,Low Interest Coverage
+HINDALCO,Negative Profit Growth
+HINDALCO,Negative Profit Growth
+HINDALCO,Negative Sales Growth
+HINDALCO,Weak Cash Conversion
+HINDALCO,Poor Health Score
+HINDALCO,Negative Profit Growth
+HINDALCO,Negative Profit Growth
+HINDALCO,Negative Profit Growth
+HINDALCO,Negative Sales Growth
+HINDALCO,Low Interest Coverage
+HINDALCO,Negative Profit Growth
+HINDALCO,Negative Profit Growth
+HINDALCO,Negative Sales Growth
+HINDALCO,Poor Health Score
+HINDUNILVR,Negative Profit Growth
+HINDUNILVR,Poor Health Score
+ICICIBANK,High Debt
+ICICIBANK,Low Interest Coverage
+ICICIBANK,High Debt
+ICICIBANK,Low Interest Coverage
+ICICIBANK,High Debt
+ICICIBANK,Low Interest Coverage
+ICICIBANK,Weak Cash Conversion
+ICICIBANK,High Debt
+ICICIBANK,Low Interest Coverage
+ICICIBANK,Negative Profit Growth
+ICICIBANK,High Debt
+ICICIBANK,Low Interest Coverage
+ICICIBANK,High Debt
+ICICIBANK,Low Interest Coverage
+ICICIBANK,Negative Profit Growth
+ICICIBANK,High Debt
+ICICIBANK,Low Interest Coverage
+ICICIBANK,Negative Profit Growth
+ICICIBANK,High Debt
+ICICIBANK,Low Interest Coverage
+ICICIBANK,High Debt
+ICICIBANK,Low Interest Coverage
+ICICIBANK,High Debt
+ICICIBANK,Low Interest Coverage
+ICICIBANK,High Debt
+ICICIBANK,Low Interest Coverage
+ICICIBANK,Weak Cash Conversion
+ICICIBANK,High Debt
+ICICIBANK,Low Interest Coverage
+ICICIBANK,Low Interest Coverage
+ICICIBANK,Poor Health Score
+ICICIGI,Negative Sales Growth
+ICICIGI,Weak Cash Conversion
+ICICIGI,Negative Profit Growth
+ICICIGI,Low Interest Coverage
+ICICIGI,Negative Sales Growth
+ICICIGI,Low Interest Coverage
+ICICIGI,Negative Profit Growth
+ICICIGI,Low Interest Coverage
+ICICIGI,Poor Health Score
+ICICIPRULI,Weak Cash Conversion
+ICICIPRULI,Weak Cash Conversion
+ICICIPRULI,Weak Cash Conversion
+ICICIPRULI,Negative Sales Growth
+ICICIPRULI,Negative Profit Growth
+ICICIPRULI,Negative Profit Growth
+ICICIPRULI,Negative Profit Growth
+ICICIPRULI,Negative Sales Growth
+ICICIPRULI,Negative Profit Growth
+ICICIPRULI,Negative Profit Growth
+ICICIPRULI,Negative Sales Growth
+ICICIPRULI,Negative Sales Growth
+ICICIPRULI,Weak Cash Conversion
+ICICIPRULI,Weak Cash Conversion
+ICICIPRULI,Negative Sales Growth
+ICICIPRULI,Poor Health Score
+INDIGO,High Debt
+INDIGO,High Debt
+INDIGO,Negative Profit Growth
+INDIGO,Negative Profit Growth
+INDIGO,Negative Profit Growth
+INDIGO,Negative Profit Growth
+INDIGO,Weak Cash Conversion
+INDIGO,Negative Sales Growth
+INDIGO,Weak Cash Conversion
+INDIGO,Negative Profit Growth
+INDIGO,Weak Cash Conversion
+INDIGO,Weak Cash Conversion
+INDIGO,Negative Profit Growth
+INDIGO,Negative Profit Growth
+INDIGO,Poor Health Score
+INDUSINDBK,High Debt
+INDUSINDBK,Low Interest Coverage
+INDUSINDBK,Weak Cash Conversion
+INDUSINDBK,Poor Health Score
+INDUSINDBK,High Debt
+INDUSINDBK,Low Interest Coverage
+INDUSINDBK,Weak Cash Conversion
+INDUSINDBK,High Debt
+INDUSINDBK,Low Interest Coverage
+INDUSINDBK,Weak Cash Conversion
+INDUSINDBK,High Debt
+INDUSINDBK,Low Interest Coverage
+INDUSINDBK,Weak Cash Conversion
+INDUSINDBK,High Debt
+INDUSINDBK,Low Interest Coverage
+INDUSINDBK,High Debt
+INDUSINDBK,Low Interest Coverage
+INDUSINDBK,Weak Cash Conversion
+INDUSINDBK,High Debt
+INDUSINDBK,Low Interest Coverage
+INDUSINDBK,Negative Profit Growth
+INDUSINDBK,Weak Cash Conversion
+INDUSINDBK,High Debt
+INDUSINDBK,Low Interest Coverage
+INDUSINDBK,Weak Cash Conversion
+INDUSINDBK,High Debt
+INDUSINDBK,Negative Profit Growth
+INDUSINDBK,High Debt
+INDUSINDBK,High Debt
+INDUSINDBK,Low Interest Coverage
+INDUSINDBK,Weak Cash Conversion
+INDUSINDBK,High Debt
+INDUSINDBK,Low Interest Coverage
+INDUSINDBK,Weak Cash Conversion
+INDUSINDBK,Negative Profit Growth
+INDUSINDBK,Poor Health Score
+INFY,Negative Profit Growth
+INFY,Poor Health Score
+IOC,Low Interest Coverage
+IOC,Negative Profit Growth
+IOC,Negative Sales Growth
+IOC,Negative Sales Growth
+IOC,Negative Profit Growth
+IOC,Negative Profit Growth
+IOC,Negative Sales Growth
+IOC,Weak Cash Conversion
+IOC,Poor Health Score
+IOC,Negative Profit Growth
+IOC,Negative Sales Growth
+IOC,Negative Profit Growth
+IOC,Negative Sales Growth
+IOC,Negative Profit Growth
+IOC,Negative Sales Growth
+IOC,Poor Health Score
+IRCTC,Negative Profit Growth
+IRCTC,Negative Sales Growth
+IRCTC,Weak Cash Conversion
+IRCTC,Negative Profit Growth
+IRCTC,Negative Sales Growth
+IRCTC,Poor Health Score
+IRFC,High Debt
+IRFC,Low Interest Coverage
+IRFC,Poor Health Score
+IRFC,High Debt
+IRFC,Low Interest Coverage
+IRFC,High Debt
+IRFC,Low Interest Coverage
+IRFC,Poor Health Score
+IRFC,High Debt
+IRFC,Low Interest Coverage
+IRFC,Weak Cash Conversion
+IRFC,High Debt
+IRFC,Low Interest Coverage
+IRFC,Weak Cash Conversion
+IRFC,High Debt
+IRFC,Low Interest Coverage
+IRFC,Weak Cash Conversion
+IRFC,High Debt
+IRFC,Low Interest Coverage
+IRFC,Weak Cash Conversion
+IRFC,High Debt
+IRFC,Low Interest Coverage
+IRFC,Weak Cash Conversion
+IRFC,High Debt
+IRFC,Low Interest Coverage
+IRFC,Weak Cash Conversion
+IRFC,High Debt
+IRFC,Low Interest Coverage
+IRFC,Weak Cash Conversion
+IRFC,High Debt
+IRFC,Low Interest Coverage
+IRFC,Weak Cash Conversion
+IRFC,High Debt
+IRFC,Low Interest Coverage
+IRFC,Low Interest Coverage
+IRFC,Poor Health Score
+ITC,Negative Profit Growth
+ITC,Negative Profit Growth
+ITC,Negative Sales Growth
+ITC,Negative Sales Growth
+ITC,Poor Health Score
+JINDALSTEL,Negative Profit Growth
+JINDALSTEL,Negative Sales Growth
+JINDALSTEL,High Debt
+JINDALSTEL,Low Interest Coverage
+JINDALSTEL,Negative Profit Growth
+JINDALSTEL,Weak Cash Conversion
+JINDALSTEL,Poor Health Score
+JINDALSTEL,Low Interest Coverage
+JINDALSTEL,Weak Cash Conversion
+JINDALSTEL,Low Interest Coverage
+JINDALSTEL,Negative Profit Growth
+JINDALSTEL,Weak Cash Conversion
+JINDALSTEL,Poor Health Score
+JINDALSTEL,Low Interest Coverage
+JINDALSTEL,Negative Profit Growth
+JINDALSTEL,Weak Cash Conversion
+JINDALSTEL,Low Interest Coverage
+JINDALSTEL,Weak Cash Conversion
+JINDALSTEL,Low Interest Coverage
+JINDALSTEL,Negative Profit Growth
+JINDALSTEL,Negative Sales Growth
+JINDALSTEL,Weak Cash Conversion
+JINDALSTEL,Poor Health Score
+JINDALSTEL,Negative Profit Growth
+JINDALSTEL,Negative Sales Growth
+JINDALSTEL,Negative Profit Growth
+JINDALSTEL,Negative Sales Growth
+JINDALSTEL,Negative Profit Growth
+JINDALSTEL,Negative Sales Growth
+JINDALSTEL,Poor Health Score
+JIOFIN,Weak Cash Conversion
+JIOFIN,Poor Health Score
+JSWENERGY,Negative Profit Growth
+JSWENERGY,Negative Sales Growth
+JSWENERGY,Low Interest Coverage
+JSWENERGY,Negative Profit Growth
+JSWENERGY,Negative Sales Growth
+JSWENERGY,Low Interest Coverage
+JSWENERGY,Negative Profit Growth
+JSWENERGY,Negative Sales Growth
+JSWENERGY,Negative Sales Growth
+JSWENERGY,Negative Profit Growth
+JSWENERGY,Negative Sales Growth
+JSWENERGY,Negative Profit Growth
+JSWENERGY,Negative Sales Growth
+JSWENERGY,Poor Health Score
+JSWSTEEL,Negative Profit Growth
+JSWSTEEL,High Debt
+JSWSTEEL,Low Interest Coverage
+JSWSTEEL,Negative Profit Growth
+JSWSTEEL,Negative Sales Growth
+JSWSTEEL,Weak Cash Conversion
+JSWSTEEL,Poor Health Score
+JSWSTEEL,Negative Profit Growth
+JSWSTEEL,Negative Profit Growth
+JSWSTEEL,Negative Sales Growth
+JSWSTEEL,Negative Profit Growth
+JSWSTEEL,Negative Profit Growth
+JSWSTEEL,Negative Sales Growth
+JSWSTEEL,Poor Health Score
+KOTAKBANK,High Debt
+KOTAKBANK,Low Interest Coverage
+KOTAKBANK,High Debt
+KOTAKBANK,Low Interest Coverage
+KOTAKBANK,High Debt
+KOTAKBANK,Low Interest Coverage
+KOTAKBANK,High Debt
+KOTAKBANK,Low Interest Coverage
+KOTAKBANK,High Debt
+KOTAKBANK,Low Interest Coverage
+KOTAKBANK,High Debt
+KOTAKBANK,Low Interest Coverage
+KOTAKBANK,Weak Cash Conversion
+KOTAKBANK,High Debt
+KOTAKBANK,Low Interest Coverage
+KOTAKBANK,Weak Cash Conversion
+KOTAKBANK,High Debt
+KOTAKBANK,Low Interest Coverage
+KOTAKBANK,High Debt
+KOTAKBANK,Low Interest Coverage
+KOTAKBANK,Negative Sales Growth
+KOTAKBANK,Weak Cash Conversion
+KOTAKBANK,High Debt
+KOTAKBANK,Low Interest Coverage
+KOTAKBANK,High Debt
+KOTAKBANK,Low Interest Coverage
+KOTAKBANK,Weak Cash Conversion
+KOTAKBANK,High Debt
+KOTAKBANK,Low Interest Coverage
+KOTAKBANK,Low Interest Coverage
+KOTAKBANK,Poor Health Score
+LICI,High Debt
+LICI,High Debt
+LICI,Weak Cash Conversion
+LICI,Poor Health Score
+LODHA,High Debt
+LODHA,Low Interest Coverage
+LODHA,Poor Health Score
+LODHA,High Debt
+LODHA,High Debt
+LODHA,High Debt
+LODHA,Negative Profit Growth
+LODHA,High Debt
+LODHA,Negative Profit Growth
+LODHA,Negative Sales Growth
+LODHA,High Debt
+LODHA,High Debt
+LODHA,Weak Cash Conversion
+LODHA,High Debt
+LODHA,Negative Profit Growth
+LODHA,High Debt
+LODHA,Low Interest Coverage
+LODHA,Negative Profit Growth
+LODHA,Negative Sales Growth
+LODHA,Negative Profit Growth
+LT,Weak Cash Conversion
+LT,Negative Profit Growth
+LT,Weak Cash Conversion
+LT,Weak Cash Conversion
+LT,Negative Profit Growth
+LT,Weak Cash Conversion
+LT,Weak Cash Conversion
+LT,Weak Cash Conversion
+LT,Low Interest Coverage
+LT,Negative Sales Growth
+LT,Negative Profit Growth
+LT,Poor Health Score
+LTIM,Negative Profit Growth
+LTIM,Negative Profit Growth
+LTIM,Poor Health Score
+M&M,Weak Cash Conversion
+M&M,Poor Health Score
+M&M,Weak Cash Conversion
+M&M,Negative Profit Growth
+M&M,Negative Sales Growth
+M&M,Weak Cash Conversion
+M&M,Weak Cash Conversion
+M&M,Weak Cash Conversion
+M&M,Negative Profit Growth
+M&M,Weak Cash Conversion
+M&M,High Debt
+M&M,Low Interest Coverage
+M&M,Negative Profit Growth
+M&M,Negative Sales Growth
+M&M,Low Interest Coverage
+M&M,Negative Profit Growth
+M&M,Negative Sales Growth
+M&M,Weak Cash Conversion
+M&M,Weak Cash Conversion
+M&M,Poor Health Score
+MARUTI,Negative Profit Growth
+MARUTI,Negative Profit Growth
+MARUTI,Negative Sales Growth
+MARUTI,Negative Profit Growth
+MARUTI,Negative Sales Growth
+MARUTI,Negative Profit Growth
+MARUTI,Weak Cash Conversion
+MARUTI,Poor Health Score
+MOTHERSON,High Debt
+MOTHERSON,Negative Profit Growth
+MOTHERSON,Negative Profit Growth
+MOTHERSON,Negative Sales Growth
+MOTHERSON,Negative Sales Growth
+MOTHERSON,Negative Profit Growth
+MOTHERSON,Poor Health Score
+NAUKRI,Negative Profit Growth
+NAUKRI,Negative Profit Growth
+NAUKRI,Weak Cash Conversion
+NAUKRI,Negative Profit Growth
+NAUKRI,Low Interest Coverage
+NAUKRI,Negative Profit Growth
+NAUKRI,Weak Cash Conversion
+NAUKRI,Negative Profit Growth
+NAUKRI,Low Interest Coverage
+NAUKRI,Weak Cash Conversion
+NAUKRI,Low Interest Coverage
+NAUKRI,Negative Profit Growth
+NAUKRI,Weak Cash Conversion
+NAUKRI,Negative Profit Growth
+NAUKRI,Negative Sales Growth
+NAUKRI,Weak Cash Conversion
+NAUKRI,Weak Cash Conversion
+NAUKRI,Negative Profit Growth
+NAUKRI,Weak Cash Conversion
+NAUKRI,Negative Profit Growth
+NAUKRI,Negative Profit Growth
+NAUKRI,Poor Health Score
+NESTLEIND,Negative Profit Growth
+NESTLEIND,Negative Sales Growth
+NESTLEIND,Negative Profit Growth
+NESTLEIND,Negative Sales Growth
+NESTLEIND,Poor Health Score
+NHPC,Negative Profit Growth
+NHPC,Negative Profit Growth
+NHPC,Negative Profit Growth
+NHPC,Negative Sales Growth
+NHPC,Negative Sales Growth
+NHPC,Negative Sales Growth
+NHPC,Negative Profit Growth
+NHPC,Negative Sales Growth
+NHPC,Negative Profit Growth
+NHPC,Poor Health Score
+NTPC,Negative Profit Growth
+NTPC,Negative Profit Growth
+NTPC,Negative Sales Growth
+NTPC,Negative Profit Growth
+NTPC,Negative Profit Growth
+NTPC,Negative Profit Growth
+NTPC,Poor Health Score
+ONGC,Negative Profit Growth
+ONGC,Negative Sales Growth
+ONGC,Negative Profit Growth
+ONGC,Negative Sales Growth
+ONGC,Negative Profit Growth
+ONGC,Negative Profit Growth
+ONGC,Negative Sales Growth
+ONGC,Negative Sales Growth
+ONGC,Negative Profit Growth
+ONGC,Negative Sales Growth
+ONGC,Negative Profit Growth
+ONGC,Poor Health Score
+PFC,High Debt
+PFC,Low Interest Coverage
+PFC,Weak Cash Conversion
+PFC,Poor Health Score
+PFC,High Debt
+PFC,Low Interest Coverage
+PFC,Weak Cash Conversion
+PFC,High Debt
+PFC,Low Interest Coverage
+PFC,Weak Cash Conversion
+PFC,High Debt
+PFC,Low Interest Coverage
+PFC,Weak Cash Conversion
+PFC,High Debt
+PFC,Low Interest Coverage
+PFC,Negative Profit Growth
+PFC,Negative Sales Growth
+PFC,High Debt
+PFC,Low Interest Coverage
+PFC,Weak Cash Conversion
+PFC,High Debt
+PFC,Low Interest Coverage
+PFC,Weak Cash Conversion
+PFC,High Debt
+PFC,Low Interest Coverage
+PFC,Negative Profit Growth
+PFC,Weak Cash Conversion
+PFC,High Debt
+PFC,Low Interest Coverage
+PFC,Weak Cash Conversion
+PFC,High Debt
+PFC,Low Interest Coverage
+PFC,Weak Cash Conversion
+PFC,High Debt
+PFC,Low Interest Coverage
+PFC,Weak Cash Conversion
+PFC,High Debt
+PFC,Low Interest Coverage
+PFC,Weak Cash Conversion
+PFC,Low Interest Coverage
+PFC,Poor Health Score
+PIDILITIND,Negative Profit Growth
+PIDILITIND,Negative Sales Growth
+PIDILITIND,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Negative Sales Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Negative Sales Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Negative Sales Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Negative Sales Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Negative Sales Growth
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,Negative Sales Growth
+PNB,High Debt
+PNB,Negative Sales Growth
+PNB,High Debt
+PNB,Negative Sales Growth
+PNB,High Debt
+PNB,Negative Sales Growth
+PNB,High Debt
+PNB,Negative Sales Growth
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,Negative Profit Growth
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,High Debt
+PNB,Weak Cash Conversion
+PNB,Poor Health Score
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,High Debt
+POWERGRID,Negative Profit Growth
+POWERGRID,Negative Profit Growth
+POWERGRID,Negative Sales Growth
+POWERGRID,Poor Health Score
+RECLTD,High Debt
+RECLTD,Low Interest Coverage
+RECLTD,Weak Cash Conversion
+RECLTD,Poor Health Score
+RECLTD,High Debt
+RECLTD,Low Interest Coverage
+RECLTD,Weak Cash Conversion
+RECLTD,High Debt
+RECLTD,Low Interest Coverage
+RECLTD,Weak Cash Conversion
+RECLTD,High Debt
+RECLTD,Low Interest Coverage
+RECLTD,Weak Cash Conversion
+RECLTD,High Debt
+RECLTD,Low Interest Coverage
+RECLTD,High Debt
+RECLTD,Low Interest Coverage
+RECLTD,Negative Profit Growth
+RECLTD,Negative Sales Growth
+RECLTD,Weak Cash Conversion
+RECLTD,Poor Health Score
+RECLTD,High Debt
+RECLTD,Low Interest Coverage
+RECLTD,Weak Cash Conversion
+RECLTD,High Debt
+RECLTD,Low Interest Coverage
+RECLTD,Negative Profit Growth
+RECLTD,Weak Cash Conversion
+RECLTD,High Debt
+RECLTD,Low Interest Coverage
+RECLTD,Weak Cash Conversion
+RECLTD,High Debt
+RECLTD,Low Interest Coverage
+RECLTD,Weak Cash Conversion
+RECLTD,High Debt
+RECLTD,Low Interest Coverage
+RECLTD,Weak Cash Conversion
+RECLTD,High Debt
+RECLTD,Low Interest Coverage
+RECLTD,Weak Cash Conversion
+RECLTD,Low Interest Coverage
+RECLTD,Poor Health Score
+RELIANCE,Negative Sales Growth
+RELIANCE,Negative Sales Growth
+RELIANCE,Negative Profit Growth
+RELIANCE,Negative Sales Growth
+RELIANCE,Poor Health Score
+SBILIFE,Weak Cash Conversion
+SBILIFE,Negative Sales Growth
+SBILIFE,Negative Sales Growth
+SBILIFE,Negative Sales Growth
+SBILIFE,Negative Sales Growth
+SBILIFE,Poor Health Score
+SBIN,Low Interest Coverage
+SBIN,Poor Health Score
+SBIN,Low Interest Coverage
+SBIN,Negative Profit Growth
+SBIN,Low Interest Coverage
+SBIN,Low Interest Coverage
+SBIN,Negative Profit Growth
+SBIN,Poor Health Score
+SBIN,Low Interest Coverage
+SBIN,Negative Profit Growth
+SBIN,Weak Cash Conversion
+SBIN,Poor Health Score
+SBIN,Low Interest Coverage
+SBIN,Negative Sales Growth
+SBIN,Low Interest Coverage
+SBIN,Negative Profit Growth
+SBIN,Low Interest Coverage
+SBIN,Low Interest Coverage
+SBIN,Low Interest Coverage
+SBIN,Low Interest Coverage
+SBIN,Weak Cash Conversion
+SBIN,Low Interest Coverage
+SBIN,Weak Cash Conversion
+SBIN,Low Interest Coverage
+SBIN,Poor Health Score
+SHREECEM,Negative Profit Growth
+SHREECEM,Negative Profit Growth
+SHREECEM,Negative Sales Growth
+SHREECEM,Poor Health Score
+SHREECEM,Negative Profit Growth
+SHREECEM,Negative Profit Growth
+SHREECEM,Negative Profit Growth
+SHREECEM,Negative Sales Growth
+SHREECEM,Poor Health Score
+SHRIRAMFIN,High Debt
+SHRIRAMFIN,Low Interest Coverage
+SHRIRAMFIN,Weak Cash Conversion
+SHRIRAMFIN,Poor Health Score
+SHRIRAMFIN,High Debt
+SHRIRAMFIN,Low Interest Coverage
+SHRIRAMFIN,Negative Profit Growth
+SHRIRAMFIN,Weak Cash Conversion
+SHRIRAMFIN,High Debt
+SHRIRAMFIN,Low Interest Coverage
+SHRIRAMFIN,Negative Profit Growth
+SHRIRAMFIN,Weak Cash Conversion
+SHRIRAMFIN,Poor Health Score
+SHRIRAMFIN,High Debt
+SHRIRAMFIN,Low Interest Coverage
+SHRIRAMFIN,Weak Cash Conversion
+SHRIRAMFIN,High Debt
+SHRIRAMFIN,Low Interest Coverage
+SHRIRAMFIN,Weak Cash Conversion
+SHRIRAMFIN,High Debt
+SHRIRAMFIN,Low Interest Coverage
+SHRIRAMFIN,Weak Cash Conversion
+SHRIRAMFIN,High Debt
+SHRIRAMFIN,Low Interest Coverage
+SHRIRAMFIN,Weak Cash Conversion
+SHRIRAMFIN,High Debt
+SHRIRAMFIN,Low Interest Coverage
+SHRIRAMFIN,Negative Profit Growth
+SHRIRAMFIN,Weak Cash Conversion
+SHRIRAMFIN,Poor Health Score
+SHRIRAMFIN,High Debt
+SHRIRAMFIN,Low Interest Coverage
+SHRIRAMFIN,Negative Profit Growth
+SHRIRAMFIN,Weak Cash Conversion
+SHRIRAMFIN,Poor Health Score
+SHRIRAMFIN,High Debt
+SHRIRAMFIN,Low Interest Coverage
+SHRIRAMFIN,Weak Cash Conversion
+SHRIRAMFIN,High Debt
+SHRIRAMFIN,Low Interest Coverage
+SHRIRAMFIN,Weak Cash Conversion
+SHRIRAMFIN,High Debt
+SHRIRAMFIN,Low Interest Coverage
+SHRIRAMFIN,Weak Cash Conversion
+SHRIRAMFIN,Low Interest Coverage
+SHRIRAMFIN,Poor Health Score
+SIEMENS,Weak Cash Conversion
+SIEMENS,Negative Profit Growth
+SIEMENS,Negative Sales Growth
+SIEMENS,Negative Sales Growth
+SIEMENS,Weak Cash Conversion
+SIEMENS,Weak Cash Conversion
+SIEMENS,Negative Profit Growth
+SIEMENS,Negative Profit Growth
+SIEMENS,Weak Cash Conversion
+SIEMENS,Negative Profit Growth
+SIEMENS,Negative Sales Growth
+SUNPHARMA,Negative Profit Growth
+SUNPHARMA,Negative Sales Growth
+SUNPHARMA,Negative Profit Growth
+SUNPHARMA,Poor Health Score
+TATACONSUM,Weak Cash Conversion
+TATACONSUM,Negative Profit Growth
+TATACONSUM,Negative Profit Growth
+TATACONSUM,Negative Sales Growth
+TATACONSUM,Weak Cash Conversion
+TATACONSUM,Negative Profit Growth
+TATACONSUM,Negative Profit Growth
+TATACONSUM,Weak Cash Conversion
+TATACONSUM,Negative Profit Growth
+TATACONSUM,Negative Profit Growth
+TATACONSUM,Poor Health Score
+TATAMOTORS,Negative Profit Growth
+TATAMOTORS,Negative Profit Growth
+TATAMOTORS,Negative Sales Growth
+TATAMOTORS,Negative Profit Growth
+TATAMOTORS,Weak Cash Conversion
+TATAMOTORS,Poor Health Score
+TATAMOTORS,Negative Profit Growth
+TATAMOTORS,Negative Sales Growth
+TATAMOTORS,Weak Cash Conversion
+TATAMOTORS,Poor Health Score
+TATAMOTORS,High Debt
+TATAMOTORS,Negative Sales Growth
+TATAMOTORS,Weak Cash Conversion
+TATAMOTORS,Poor Health Score
+TATAMOTORS,High Debt
+TATAMOTORS,Negative Profit Growth
+TATAMOTORS,Weak Cash Conversion
+TATAMOTORS,Poor Health Score
+TATAMOTORS,High Debt
+TATAMOTORS,Negative Profit Growth
+TATAMOTORS,Poor Health Score
+TATAPOWER,High Debt
+TATAPOWER,Poor Health Score
+TATAPOWER,High Debt
+TATAPOWER,Negative Profit Growth
+TATAPOWER,High Debt
+TATAPOWER,Low Interest Coverage
+TATAPOWER,Negative Sales Growth
+TATAPOWER,High Debt
+TATAPOWER,Low Interest Coverage
+TATAPOWER,Negative Sales Growth
+TATAPOWER,High Debt
+TATAPOWER,Low Interest Coverage
+TATAPOWER,Negative Sales Growth
+TATAPOWER,High Debt
+TATAPOWER,Low Interest Coverage
+TATAPOWER,Negative Sales Growth
+TATAPOWER,High Debt
+TATAPOWER,Low Interest Coverage
+TATAPOWER,Negative Profit Growth
+TATAPOWER,High Debt
+TATAPOWER,Low Interest Coverage
+TATAPOWER,Negative Profit Growth
+TATAPOWER,Negative Sales Growth
+TATAPOWER,High Debt
+TATAPOWER,Low Interest Coverage
+TATAPOWER,High Debt
+TATAPOWER,Low Interest Coverage
+TATAPOWER,Low Interest Coverage
+TATAPOWER,Poor Health Score
+TATASTEEL,High Debt
+TATASTEEL,Low Interest Coverage
+TATASTEEL,Weak Cash Conversion
+TATASTEEL,Poor Health Score
+TATASTEEL,High Debt
+TATASTEEL,Negative Profit Growth
+TATASTEEL,High Debt
+TATASTEEL,Low Interest Coverage
+TATASTEEL,Negative Profit Growth
+TATASTEEL,Negative Sales Growth
+TATASTEEL,Weak Cash Conversion
+TATASTEEL,Poor Health Score
+TATASTEEL,Low Interest Coverage
+TATASTEEL,Negative Profit Growth
+TATASTEEL,Negative Sales Growth
+TATASTEEL,Weak Cash Conversion
+TATASTEEL,Poor Health Score
+TATASTEEL,High Debt
+TATASTEEL,Weak Cash Conversion
+TATASTEEL,Negative Profit Growth
+TATASTEEL,Weak Cash Conversion
+TATASTEEL,Negative Profit Growth
+TATASTEEL,Negative Profit Growth
+TATASTEEL,Negative Sales Growth
+TATASTEEL,Negative Profit Growth
+TATASTEEL,Negative Sales Growth
+TATASTEEL,Negative Profit Growth
+TATASTEEL,Negative Sales Growth
+TATASTEEL,Weak Cash Conversion
+TATASTEEL,Poor Health Score
+TATASTEEL,Negative Profit Growth
+TATASTEEL,Negative Sales Growth
+TATASTEEL,Poor Health Score
+TCS,Negative Profit Growth
+TCS,Poor Health Score
+TECHM,Negative Profit Growth
+TECHM,Negative Profit Growth
+TECHM,Negative Profit Growth
+TECHM,Negative Profit Growth
+TECHM,Negative Profit Growth
+TECHM,Negative Profit Growth
+TECHM,Negative Profit Growth
+TECHM,Negative Profit Growth
+TECHM,Negative Profit Growth
+TECHM,Negative Sales Growth
+TECHM,Negative Profit Growth
+TECHM,Negative Sales Growth
+TECHM,Poor Health Score
+TITAN,Weak Cash Conversion
+TITAN,Negative Profit Growth
+TITAN,Negative Sales Growth
+TITAN,Weak Cash Conversion
+TITAN,Weak Cash Conversion
+TITAN,Negative Profit Growth
+TITAN,Weak Cash Conversion
+TITAN,Weak Cash Conversion
+TITAN,Weak Cash Conversion
+TITAN,Negative Profit Growth
+TITAN,Poor Health Score
+TORNTPHARM,Weak Cash Conversion
+TORNTPHARM,Negative Profit Growth
+TORNTPHARM,Negative Sales Growth
+TORNTPHARM,Negative Profit Growth
+TORNTPHARM,Negative Profit Growth
+TORNTPHARM,Negative Profit Growth
+TORNTPHARM,Poor Health Score
+TRENT,Low Interest Coverage
+TRENT,Weak Cash Conversion
+TRENT,Poor Health Score
+TRENT,Low Interest Coverage
+TRENT,Negative Profit Growth
+TRENT,Negative Profit Growth
+TRENT,Negative Sales Growth
+TRENT,Weak Cash Conversion
+TRENT,Low Interest Coverage
+TRENT,Negative Profit Growth
+TRENT,Negative Sales Growth
+TRENT,Weak Cash Conversion
+TRENT,Low Interest Coverage
+TRENT,Negative Profit Growth
+TRENT,Negative Sales Growth
+TRENT,Weak Cash Conversion
+TRENT,Low Interest Coverage
+TRENT,Negative Profit Growth
+TVSMOTOR,Negative Profit Growth
+TVSMOTOR,Weak Cash Conversion
+TVSMOTOR,High Debt
+TVSMOTOR,High Debt
+TVSMOTOR,Weak Cash Conversion
+TVSMOTOR,High Debt
+TVSMOTOR,Negative Profit Growth
+TVSMOTOR,Negative Sales Growth
+TVSMOTOR,High Debt
+TVSMOTOR,Negative Profit Growth
+TVSMOTOR,High Debt
+TVSMOTOR,Weak Cash Conversion
+TVSMOTOR,High Debt
+TVSMOTOR,Weak Cash Conversion
+TVSMOTOR,High Debt
+TVSMOTOR,Weak Cash Conversion
+TVSMOTOR,Poor Health Score
+ULTRACEMCO,Negative Profit Growth
+ULTRACEMCO,Negative Profit Growth
+ULTRACEMCO,Negative Profit Growth
+ULTRACEMCO,Negative Profit Growth
+ULTRACEMCO,Negative Profit Growth
+ULTRACEMCO,Negative Profit Growth
+ULTRACEMCO,Poor Health Score
+UNIONBANK,High Debt
+UNIONBANK,Low Interest Coverage
+UNIONBANK,Weak Cash Conversion
+UNIONBANK,Poor Health Score
+UNIONBANK,High Debt
+UNIONBANK,Low Interest Coverage
+UNIONBANK,Negative Profit Growth
+UNIONBANK,High Debt
+UNIONBANK,Low Interest Coverage
+UNIONBANK,Weak Cash Conversion
+UNIONBANK,Poor Health Score
+UNIONBANK,High Debt
+UNIONBANK,Low Interest Coverage
+UNIONBANK,Negative Profit Growth
+UNIONBANK,Weak Cash Conversion
+UNIONBANK,Poor Health Score
+UNIONBANK,High Debt
+UNIONBANK,Low Interest Coverage
+UNIONBANK,Negative Profit Growth
+UNIONBANK,Weak Cash Conversion
+UNIONBANK,Poor Health Score
+UNIONBANK,High Debt
+UNIONBANK,Low Interest Coverage
+UNIONBANK,Negative Profit Growth
+UNIONBANK,Weak Cash Conversion
+UNIONBANK,Poor Health Score
+UNIONBANK,High Debt
+UNIONBANK,Low Interest Coverage
+UNIONBANK,Negative Profit Growth
+UNIONBANK,High Debt
+UNIONBANK,Low Interest Coverage
+UNIONBANK,Weak Cash Conversion
+UNIONBANK,Poor Health Score
+UNIONBANK,High Debt
+UNIONBANK,Low Interest Coverage
+UNIONBANK,Negative Profit Growth
+UNIONBANK,High Debt
+UNIONBANK,Low Interest Coverage
+UNIONBANK,Negative Sales Growth
+UNIONBANK,High Debt
+UNIONBANK,Low Interest Coverage
+UNIONBANK,High Debt
+UNIONBANK,Low Interest Coverage
+UNIONBANK,Low Interest Coverage
+UNIONBANK,Poor Health Score
+UNITDSPR,Low Interest Coverage
+UNITDSPR,Weak Cash Conversion
+UNITDSPR,Poor Health Score
+UNITDSPR,Low Interest Coverage
+UNITDSPR,Weak Cash Conversion
+UNITDSPR,Poor Health Score
+UNITDSPR,Low Interest Coverage
+UNITDSPR,Negative Profit Growth
+UNITDSPR,Negative Sales Growth
+UNITDSPR,Weak Cash Conversion
+UNITDSPR,Poor Health Score
+UNITDSPR,Low Interest Coverage
+UNITDSPR,Negative Profit Growth
+UNITDSPR,Negative Sales Growth
+UNITDSPR,Poor Health Score
+UNITDSPR,Negative Profit Growth
+UNITDSPR,Poor Health Score
+UNITDSPR,Negative Sales Growth
+UNITDSPR,Poor Health Score
+UNITDSPR,Negative Profit Growth
+UNITDSPR,Negative Sales Growth
+UNITDSPR,Poor Health Score
+UNITDSPR,Negative Profit Growth
+UNITDSPR,Negative Sales Growth
+UNITDSPR,Poor Health Score
+UNITDSPR,Negative Profit Growth
+UNITDSPR,Poor Health Score
+VBL,Low Interest Coverage
+VBL,Poor Health Score
+VBL,Low Interest Coverage
+VBL,Negative Profit Growth
+VBL,Weak Cash Conversion
+VBL,Poor Health Score
+VBL,Negative Profit Growth
+VBL,Weak Cash Conversion
+VBL,Poor Health Score
+VBL,Negative Profit Growth
+VBL,Low Interest Coverage
+VBL,Negative Profit Growth
+VBL,Negative Profit Growth
+VBL,Negative Sales Growth
+VBL,Poor Health Score
+VEDL,Low Interest Coverage
+VEDL,Weak Cash Conversion
+VEDL,Poor Health Score
+VEDL,Negative Profit Growth
+VEDL,Weak Cash Conversion
+VEDL,Poor Health Score
+VEDL,Low Interest Coverage
+VEDL,Negative Sales Growth
+VEDL,Weak Cash Conversion
+VEDL,Poor Health Score
+VEDL,Negative Profit Growth
+VEDL,Negative Profit Growth
+VEDL,Poor Health Score
+VEDL,Negative Profit Growth
+VEDL,Negative Sales Growth
+VEDL,Weak Cash Conversion
+VEDL,Poor Health Score
+VEDL,Negative Profit Growth
+VEDL,Poor Health Score
+VEDL,Negative Profit Growth
+VEDL,Negative Profit Growth
+VEDL,Negative Sales Growth
+VEDL,Poor Health Score
+VEDL,Poor Health Score
+WIPRO,Poor Health Score
+WIPRO,Poor Health Score
+WIPRO,Poor Health Score
+WIPRO,Negative Profit Growth
+WIPRO,Poor Health Score
+WIPRO,Negative Profit Growth
+WIPRO,Negative Sales Growth
+WIPRO,Poor Health Score
+WIPRO,Poor Health Score
+WIPRO,Negative Profit Growth
+WIPRO,Negative Profit Growth
+WIPRO,Negative Sales Growth
+WIPRO,Poor Health Score
+WIPRO,Negative Sales Growth
+WIPRO,Poor Health Score
+ZOMATO,Low Interest Coverage
+ZOMATO,Poor Health Score
+ZOMATO,Low Interest Coverage
+ZOMATO,Low Interest Coverage
+ZOMATO,Low Interest Coverage
+ZOMATO,Negative Profit Growth
+ZOMATO,Negative Sales Growth
+ZOMATO,Poor Health Score
+ZOMATO,Low Interest Coverage
+ZOMATO,Low Interest Coverage
+ZOMATO,Negative Profit Growth
+ZOMATO,Low Interest Coverage
+ZOMATO,Negative Profit Growth
+ZYDUSLIFE,Poor Health Score
+ZYDUSLIFE,Negative Profit Growth
+ZYDUSLIFE,Negative Sales Growth
+ZYDUSLIFE,Poor Health Score
+ZYDUSLIFE,Poor Health Score
+ZYDUSLIFE,Negative Profit Growth
+ZYDUSLIFE,Poor Health Score
+ZYDUSLIFE,Weak Cash Conversion
+ZYDUSLIFE,Poor Health Score
+ZYDUSLIFE,Negative Profit Growth
+ZYDUSLIFE,Poor Health Score
+LODHA,Top 10 ranked company
+TRENT,Top 10 ranked company
+ZOMATO,Top 10 ranked company
+ADANIGREEN,Top 10 ranked company
+VBL,Top 10 ranked company
+MOTHERSON,Top 10 ranked company
+ICICIGI,Top 10 ranked company
+KOTAKBANK,Top 10 ranked company
+HDFCBANK,Top 10 ranked company
+DLF,Top 10 ranked company
+BHEL,Top 10 ranked company
+SHRIRAMFIN,Top 10 ranked company
+CHOLAFIN,Top 10 ranked company
+ADANIENT,Top 10 ranked company
+ADANIPORTS,Top 10 ranked company
+APOLLOHOSP,Top 10 ranked company
+PNB,Top 10 ranked company
+SBILIFE,Top 10 ranked company
+HINDALCO,Top 10 ranked company
+ICICIBANK,Top 10 ranked company
+BHARTIARTL,Top 10 ranked company
+VEDL,Top 10 ranked company
+TVSMOTOR,Top 10 ranked company
+UNIONBANK,Top 10 ranked company
+TECHM,Top 10 ranked company
+CIPLA,Top 10 ranked company
+HAVELLS,Top 10 ranked company
+ADANIENSOL,Top 10 ranked company
+DMART,Top 10 ranked company
+HEROMOTOCO,Top 10 ranked company
+DIVISLAB,Top 10 ranked company
+BEL,Top 10 ranked company
+AXISBANK,Top 10 ranked company
+BAJFINANCE,Top 10 ranked company
+ZYDUSLIFE,Top 10 ranked company
+TORNTPHARM,Top 10 ranked company
+SUNPHARMA,Top 10 ranked company
+BAJAJFINSV,Top 10 ranked company
+JSWENERGY,Top 10 ranked company
+GAIL,Top 10 ranked company
+PFC,Top 10 ranked company
+PIDILITIND,Top 10 ranked company
+CANBK,Top 10 ranked company
+DRREDDY,Top 10 ranked company
+SBIN,Top 10 ranked company
+ONGC,Top 10 ranked company
+RECLTD,Top 10 ranked company
+WIPRO,Top 10 ranked company
+HAL,Top 10 ranked company
+ICICIPRULI,Top 10 ranked company
+HDFCLIFE,Top 10 ranked company
+INDIGO,Top 10 ranked company
+M&M,Top 10 ranked company
+LT,Top 10 ranked company
+LICI,Top 10 ranked company
+INDUSINDBK,Top 10 ranked company
+BAJAJ-AUTO,Top 10 ranked company
+ATGL,Top 10 ranked company
+ADANIPOWER,Top 10 ranked company
+ABB,Top 10 ranked company
+JIOFIN,Top 10 ranked company
+INFY,Top 10 ranked company
+IRCTC,Top 10 ranked company
+ITC,Top 10 ranked company
+NTPC,Top 10 ranked company
+EICHERMOT,Top 10 ranked company
+BANKBARODA,Top 10 ranked company
+HCLTECH,Top 10 ranked company
+TATACONSUM,Top 10 ranked company
+TITAN,Top 10 ranked company
+TCS,Top 10 ranked company
+TATAMOTORS,Top 10 ranked company
+LTIM,Top 10 ranked company
+ASIANPAINT,Top 10 ranked company
+ADANIPORTS,Top 10 ranked company
+BOSCHLTD,Top 10 ranked company
+BRITANNIA,Top 10 ranked company
+BPCL,Top 10 ranked company
+DABUR,Top 10 ranked company
+COALINDIA,Top 10 ranked company
+AMBUJACEM,Top 10 ranked company
+JSWSTEEL,Top 10 ranked company
+IRFC,Top 10 ranked company
+JINDALSTEL,Top 10 ranked company
+IOC,Top 10 ranked company
+GRASIM,Top 10 ranked company
+GODREJCP,Top 10 ranked company
+HINDUNILVR,Top 10 ranked company
+BAJAJHLDNG,Top 10 ranked company
+RELIANCE,Top 10 ranked company
+POWERGRID,Top 10 ranked company
+NHPC,Top 10 ranked company
+SHREECEM,Top 10 ranked company
+NESTLEIND,Top 10 ranked company
+MARUTI,Top 10 ranked company
+NAUKRI,Top 10 ranked company
+UNITDSPR,Top 10 ranked company
+ULTRACEMCO,Top 10 ranked company
+TATASTEEL,Top 10 ranked company
+TATAPOWER,Top 10 ranked company
+ADANIPOWER,Sector leader - Energy
+ASIANPAINT,Sector leader - Materials
+ASIANPAINT,Sector leader - Materials
+BAJAJ-AUTO,Sector leader - Consumer Discretionary
+BAJAJ-AUTO,Sector leader - Consumer Discretionary
+CIPLA,Sector leader - Healthcare
+DLF,Sector leader - Real Estate
+DRREDDY,Sector leader - Healthcare
+HCLTECH,Sector leader - Information Technology
+HDFCLIFE,Sector leader - Financials
+LT,Sector leader - Industrials
+NAUKRI,Sector leader - Communication Services
+NESTLEIND,Sector leader - Consumer Staples
+PIDILITIND,Sector leader - Materials
+TORNTPHARM,Sector leader - Healthcare

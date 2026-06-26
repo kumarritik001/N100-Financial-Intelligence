@@ -33,3 +33,24 @@ src/
 pip install -r requirements.txt
 streamlit run src/dashboard/home.py
 ```
+
+## 📊 Power BI Dashboard
+
+The project also includes an interactive Power BI report built on the processed financial dataset.
+
+### Dashboards
+
+- Executive Overview
+- Company Analysis
+- Investment Screener
+- Sector Intelligence
+- Peer Comparison
+- Risk & Alerts
+- Portfolio Insights
+
+### Technologies
+
+- Power BI
+- DAX
+- PostgreSQL
+- Python
